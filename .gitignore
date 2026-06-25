@@ -1,0 +1,9 @@
+dashboard/node_modules/
+dashboard/.next/
+dashboard/out/
+dashboard/.env*
+collector/.venv/
+collector/logs/*.log
+__pycache__/
+*.pyc
+.DS_Store
