@@ -2,6 +2,8 @@
 
 MVP lokal untuk dashboard media monitoring Indonesia. Collector Python mengambil Google News RSS, menyimpan hasil ke JSON, lalu dashboard Next.js membaca file JSON tersebut.
 
+> Built with vibe coding: pengembangan project ini dibantu AI coding agents. Lihat [`AGENTS.md`](AGENTS.md) untuk detail workflow dan peran agent.
+
 ## Struktur
 
 ```text
